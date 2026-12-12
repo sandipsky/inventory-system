@@ -32,6 +32,22 @@ nbdist/
 .nb-gradle/
 
 # =========================================================
+#  Backend (Django) — backend.django/
+# =========================================================
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+backend.django/venv/
+backend.django/.venv/
+
+# Local SQLite database
+backend.django/db.sqlite3
+backend.django/db.sqlite3-journal
+
+# =========================================================
 #  Frontend (Angular) — frontend/
 # =========================================================
 
