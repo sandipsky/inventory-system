@@ -93,9 +93,16 @@ REST_FRAMEWORK = {
     'DEFAULT_PERMISSION_CLASSES': [
         'rest_framework.permissions.IsAuthenticated',
     ],
+    # Filtering, searching and sorting
     'DEFAULT_FILTER_BACKENDS': [
         'django_filters.rest_framework.DjangoFilterBackend',
+        'rest_framework.filters.SearchFilter',
+        'rest_framework.filters.OrderingFilter',
     ],
+
+    # Pagination
+    'DEFAULT_PAGINATION_CLASS':
+        'common.pagination.PagePagination',
 }
 
 # JWT: one-hour access token, like the Java backend's jwt.expiration
