@@ -50,7 +50,12 @@ INSTALLED_APPS = [
     'apps.masters.category',
     'apps.masters.packings',
     'apps.masters.taxtype',
+    'apps.roles',
+    'apps.users',
 ]
+
+# Use our own User model instead of Django's
+AUTH_USER_MODEL = 'users.User'
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
