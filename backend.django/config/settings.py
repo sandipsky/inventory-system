@@ -50,6 +50,7 @@ INSTALLED_APPS = [
     'apps.masters.category',
     'apps.masters.packings',
     'apps.masters.taxtype',
+    'apps.products',
     'apps.roles',
     'apps.users',
 ]
@@ -108,6 +109,12 @@ REST_FRAMEWORK = {
     # Pagination
     'DEFAULT_PAGINATION_CLASS':
         'common.pagination.PagePagination',
+
+    # Return decimals as numbers (40.0), not strings ("40.00")
+    'COERCE_DECIMAL_TO_STRING': False,
+
+    # 409 instead of 500 when deleting a record that is still in use
+    'EXCEPTION_HANDLER': 'common.exceptions.exception_handler',
 }
 
 # JWT: one-hour access token, like the Java backend's jwt.expiration
