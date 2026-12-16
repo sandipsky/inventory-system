@@ -51,6 +51,7 @@ INSTALLED_APPS = [
     'apps.masters.packings',
     'apps.masters.taxtype',
     'apps.products',
+    'apps.accounting.account',
     'apps.roles',
     'apps.users',
 ]
